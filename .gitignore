@@ -1,0 +1,61 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===== Virtual Environments =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Secrets =====
+.env
+.env.local
+*.pem
+*.key
+secrets/
+credentials.json
+
+# ===== IDE and Editor Files =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== Testing & coverage =====
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Jupyter Notebooks =====
+.ipynb_checkpoints/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== LLM / Generative AI =====
+.chroma/
+chroma_db/
+*.faiss
+*.pkl
+models/
+checkpoints/
+.langchain.db/
+.cache/
+
+# ===== Local Configurations =====
+data/raw/
+data/processed/
+*.sqlite
+*.db
